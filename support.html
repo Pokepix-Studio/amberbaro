@@ -1,130 +1,142 @@
 <!DOCTYPE html>
 <html lang="en" translate="no" class="notranslate">
 <head>
-  <meta charset="utf-8" />
+  <meta charset="UTF-8" />
   <meta http-equiv="Content-Language" content="en" />
   <meta name="google" content="notranslate" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AmberBaro — Support Center &amp; FAQ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — AmberBaro</title>
+  <meta name="description" content="Official customer support, setup guide, backup instructions, and frequently asked questions for AmberBaro on iOS, Apple Watch, and Android." />
   <link rel="icon" type="image/png" href="icon.png" />
-  <style>
-    :root {
-      --bg: #000000;
-      --surface: #0e0b07;
-      --border: #3d2a0d;
-      --amber: #ffb000;
-      --text: #f5dfb0;
-      --muted: #b59862;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.65;
-    }
-    a { color: var(--amber); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    header { border-bottom: 1px solid var(--border); background: #000; }
-    .nav {
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--text); }
-    .brand img { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border); }
-    .nav-links { display: flex; gap: 18px; font-size: 0.92rem; font-weight: 600; }
-    main { max-width: 820px; margin: 0 auto; padding: 36px 20px 72px; }
-    h1, h2, h3 { color: var(--amber); }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 22px 26px;
-      margin-bottom: 20px;
-    }
-    .card h2, .card h3 { margin-top: 0; }
-    .contact-btn {
-      display: inline-block;
-      margin-top: 8px;
-      background: var(--amber);
-      color: #000;
-      font-weight: 800;
-      padding: 10px 18px;
-      border-radius: 10px;
-    }
-    .contact-btn:hover { text-decoration: none; opacity: 0.9; }
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 24px 20px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body translate="no" class="notranslate">
-  <header>
-    <nav class="nav">
+  <header class="topbar">
+    <div class="topbar-inner">
       <a class="brand" href="index.html">
-        <img src="icon.png" alt="AmberBaro" />
+        <img src="icon.png" alt="AmberBaro Icon" />
         <span>AmberBaro</span>
       </a>
-      <div class="nav-links">
+      <nav class="nav-links">
         <a href="index.html">Overview</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy &amp; Terms</a>
-      </div>
-    </nav>
+        <a class="active" href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms (EULA)</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>AmberBaro Support &amp; FAQ</h1>
-    <p style="color:var(--muted);">Need help with barometric drop alerts, backups, or Pro subscriptions? Find instant answers below or contact us directly.</p>
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill">Support &amp; Documentation</span>
+      <h1>Support Center &amp; Frequently Asked Questions</h1>
+      <p>Need help configuring pressure-drop thresholds, restoring a Pro purchase, or exporting your neurologist PDF? Use the quick guides below or reach our team directly.</p>
 
-    <div class="card">
-      <h2>Direct Customer Support</h2>
-      <p>We respond to support requests within 24–48 business hours. When reporting a bug, please include your device model and OS version (iOS / Android).</p>
-      <a class="contact-btn" href="mailto:phamngoch474@gmail.com?subject=AmberBaro%20Support%20Request">Email Support: phamngoch474@gmail.com</a>
-    </div>
+      <div class="support-grid">
+        <div class="support-box">
+          <h3>Direct Email Support</h3>
+          <p>Typical response time: <strong>within 24 hours</strong> (Mon–Sat). Please mention your device model and iOS / Android version if reporting a bug.</p>
+          <a class="btn primary" href="mailto:phamngoch474@gmail.com?subject=AmberBaro%20Support%20Request">Email phamngoch474@gmail.com</a>
+        </div>
+        <div class="support-box">
+          <h3>Quick Diagnostic Tip</h3>
+          <p>Want to test alerts, Live Activities, and the 1-page PDF before the next real storm arrives? Open <code>Settings → Storm Preview</code> and tap <strong>Preview Storm Scenario</strong>.</p>
+        </div>
+      </div>
 
-    <div class="card">
-      <h3>How do I back up or transfer my migraine diary to a new phone?</h3>
-      <p>Because AmberBaro stores 100% of your health logs privately on your device with zero cloud account, open <strong>Settings &rarr; Private Backup (.json)</strong> and tap <strong>Export Backup (.json)</strong> to save your diary to iCloud Drive, Google Drive, or local Files. On your new phone, tap <strong>Restore Backup (.json)</strong> to import all entries seamlessly.</p>
-    </div>
+      <h2>1. Barometric Forecasts, Alerts &amp; Sensors</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Why does AmberBaro lock the vertical Y-axis on the pressure chart?</summary>
+          <div class="faq-body">
+            <p>Conventional weather apps auto-scale the chart between the day's minimum and maximum pressure, making a harmless <code>1.0 hPa</code> fluctuation look like a dramatic vertical plunge. AmberBaro locks a consistent meteorological baseline (<code>1000–1030 hPa</code>, expanding automatically only during severe typhoons or deep low-pressure systems) so steep slopes always represent genuine barometric drops.</p>
+          </div>
+        </details>
 
-    <div class="card">
-      <h3>How do I restore my Pro Annual or Lifetime purchase?</h3>
-      <p>Open <strong>Settings</strong> (or tap the <strong>PRO</strong> badge) and tap <strong>Restore Purchases</strong> at the bottom of the screen while signed in with the same Apple ID or Google Play account used for the original purchase.</p>
-    </div>
+        <details class="faq-item">
+          <summary>How do I customize my hPa drop sensitivity and alert lead time?</summary>
+          <div class="faq-body">
+            <p>Go to <code>Settings → Drop Alert Threshold</code> and choose your 6-hour drop sensitivity (for example, <code>-3.0 hPa</code> for high sensitivity, <code>-5.0 hPa</code> standard, or your auto-calibrated personal threshold from <em>Insights</em>). You can also set quiet hours or lead-time preferences and tap <strong>Send Test Alert</strong> to verify notification permissions.</p>
+          </div>
+        </details>
 
-    <div class="card">
-      <h3>How do I cancel my 7-day free trial or subscription?</h3>
-      <ul>
-        <li><strong>iPhone / iPad:</strong> Open <em>Settings &rarr; [Your Name] &rarr; Subscriptions &rarr; AmberBaro</em> &rarr; <em>Cancel Subscription</em>.</li>
-        <li><strong>Android:</strong> Open <em>Google Play Store &rarr; Profile Icon &rarr; Payments &amp; subscriptions &rarr; Subscriptions &rarr; AmberBaro</em> &rarr; <em>Cancel subscription</em>.</li>
-      </ul>
-    </div>
+        <details class="faq-item">
+          <summary>How does Cabin &amp; High-Speed Train Hardware Sensor Mode work?</summary>
+          <div class="faq-body">
+            <p>Outdoor weather stations cannot measure rapid indoor pressure shifts inside pressurized aircraft cabins, high-speed trains (Shinkansen), mountain tunnels, or high-rise elevators. Enable <code>Settings → Cabin / Train Hardware Sensor</code> to read your phone's built-in physical barometer chip (<code>CMAltimeter</code> on iOS / <code>TYPE_PRESSURE</code> on Android) 100% offline — even in Airplane Mode.</p>
+          </div>
+        </details>
 
-    <div class="card">
-      <h3>Why does AmberBaro lock the chart's vertical Y-scale?</h3>
-      <p>Many weather apps auto-stretch the vertical axis so even a harmless 1.0 hPa ripple spans the entire screen height, creating unnecessary anxiety. AmberBaro uses an honest meteorological Y-scale (1000–1030 hPa baseline, expanding only for extreme typhoons) so steep curves always represent genuine barometric drops.</p>
-    </div>
+        <details class="faq-item">
+          <summary>Can I use AmberBaro without granting GPS Location permission?</summary>
+          <div class="faq-body">
+            <p>Yes. GPS is strictly optional. Tap the station selector pill in the top-left corner of the <strong>Barometer</strong> tab to choose any preset city manually without enabling Location Services.</p>
+          </div>
+        </details>
+      </div>
 
-    <div class="card">
-      <h3>How does Cabin &amp; Train Hardware Sensor Mode work?</h3>
-      <p>Inside pressurized aircraft cabins, high-speed trains, or tall buildings, outdoor weather station forecasts do not reflect indoor cabin pressure. Enable <strong>Cabin / Train Sensor</strong> in <strong>Settings</strong> to read your phone's internal physical barometer chip in real time — even 100% offline in Airplane Mode.</p>
-    </div>
+      <h2>2. Logging, Ear Relief Coach &amp; Clinical PDF Reports</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How does 1-Tap Logging and the 2-Hour Medication Relief Check work?</summary>
+          <div class="faq-body">
+            <p>Tap <strong>1-Tap Log Attack</strong> on the Dashboard, Lock Screen widget, or Apple Watch app to stamp an episode immediately with the exact ambient hPa and 6-hour pressure delta — no mandatory questionnaire required.</p>
+            <p>When you log an intervention (such as Triptans, NSAIDs, Herbal / Goreisan, Electrolytes, or Pressure Earplugs), AmberBaro schedules a gentle notification 2 hours later so you can record <strong>Full Relief</strong>, <strong>Mild Relief</strong>, or <strong>No Relief</strong> in one tap from your Lock Screen.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I export a 1-Page A4 PDF or CSV report for my neurologist?</summary>
+          <div class="faq-body">
+            <p>Open the <strong>Insights</strong> tab, scroll to <em>Neurologist Report</em>, and tap <strong>1-Page Clinic PDF</strong> (or <strong>CSV</strong>). AmberBaro renders a clean, print-friendly A4 clinical summary containing your personal hPa trigger profile, 30-day acute medication days (MOH safety check), relief efficacy breakdown, and chronological episode table.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I back up or transfer my diary to a new phone?</summary>
+          <div class="faq-body">
+            <p>Because AmberBaro never uploads your health logs to external servers, open <code>Settings → Private Backup (.json)</code> and tap <strong>Export Backup (.json)</strong> to save an encrypted-at-rest file in your iCloud Drive, Google Drive, or Files app. On your new device, tap <strong>Restore Backup (.json)</strong> to merge or restore your complete history.</p>
+          </div>
+        </details>
+      </div>
+
+      <h2>3. Subscriptions, 7-Day Free Trial &amp; Restore Purchases</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do I restore my AmberBaro Pro Annual or Lifetime Unlock on another device?</summary>
+          <div class="faq-body">
+            <p>Ensure you are signed in with the same Apple ID or Google Play account used for the original purchase, then open <code>Settings</code> (or tap the <strong>PRO</strong> badge) and tap <strong>Restore Purchases</strong>.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I manage or cancel my 7-day free trial or annual subscription?</summary>
+          <div class="faq-body">
+            <p>All billing is handled directly by Apple or Google so you remain in full control:</p>
+            <ul>
+              <li><strong>iOS / iPadOS:</strong> Open <code>Settings → [Your Name] → Subscriptions → AmberBaro</code> and tap <strong>Cancel Subscription</strong> at least 24 hours before the renewal date.</li>
+              <li><strong>Android:</strong> Open <code>Google Play Store → Profile → Payments &amp; subscriptions → Subscriptions → AmberBaro</code> and tap <strong>Cancel subscription</strong>.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <div class="callout">
+        <strong>Important Medical Notice:</strong> If you experience a sudden "thunderclap" headache, fever, stiff neck, confusion, vision loss, weakness, or numbness, seek emergency medical care immediately. AmberBaro is a personal tracking tool and cannot diagnose medical emergencies.
+      </div>
+    </article>
   </main>
 
-  <footer>
-    &copy; 2026 Pokepix Studio • <a href="index.html">Home</a> • <a href="privacy.html">Privacy Policy &amp; Terms</a>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pokepix Studio. AmberBaro — Barometric Pressure &amp; Migraine Log.</div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use (EULA)</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
